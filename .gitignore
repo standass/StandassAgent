@@ -1,0 +1,32 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Agent runtime data
+.myagent/
+*.jsonl
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Local experiment materials
+/quests/
+/references/
+/docs/
+/实验2报告素材/
