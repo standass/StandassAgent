@@ -2,7 +2,6 @@
 
 A lightweight and extensible personal agent harness.
 
-Currently under active development.
+Based on a Python agent starter framework provided by my instructor, Xinyang Li at the University of Electronic Science and Technology of China (UESTC), used with permission. 
 
-Based on myagent-skeleton, a Python agent starter framework provided by Xinyang Li at the University of Electronic Science and Technology of China (UESTC), used with permission, with further development and extensions.
-
+Further developed, extended, and maintained by standass.
